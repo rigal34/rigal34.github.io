@@ -292,7 +292,7 @@ export const projects = [
             "Site professionnel d'un plombier-carreleur (entreprise fictive) : vitrine des réalisations, catalogue de fournitures, demande de devis avec photos, contact et espace pro pour répondre aux clients. Réalisé par Claude Opus 5.5 sous le commandement de Bruno Rigal.",
         tech: ["PHP 8", "SQLite", "JavaScript", "CSS", "Claude Opus 5.5"],
         stats: { Pages: "50+", Vérifications: "48", Coéquipier: "IA" },
-        liveUrl: "https://location-voiture.alwaysdata.net/ligne-deau/",
+        liveUrl: "https://plomberie.bruno34.com/",
         codeUrl: "",
     },
     {
@@ -332,7 +332,7 @@ export const aiTeammate = {
     resultTitle: "Le résultat : Ligne d'Eau",
     resultText:
         "Un site professionnel de plomberie sur plusieurs pages : douches à l'italienne, rénovation de salles de bain, vitrine des chantiers, catalogue de fournitures, demande de devis avec photos et espace pro. Adapté au téléphone, à la tablette et à l'ordinateur.",
-    resultUrl: "https://location-voiture.alwaysdata.net/ligne-deau/",
+    resultUrl: "https://plomberie.bruno34.com/",
     resultNote: "Entreprise fictive, créée pour la démonstration.",
     // Ce que j'ai fait, et ce que l'IA a fait
     roles: [
