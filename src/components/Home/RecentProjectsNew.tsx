@@ -53,7 +53,7 @@ const RecentProjectsNew = () => {
                             >
                                 <div className="flex justify-between items-start mb-2 relative z-10">
                                     <h3 className={`text-lg font-bold font-mono tracking-tight ${activeProject === project.id ? "text-neon-cyan" : "text-white"}`}>
-                                        {project.codename}
+                                        {project.id === "ligne-deau" ? project.title : project.codename}
                                     </h3>
                                     <span className={`text-[9px] px-2 py-0.5 rounded border tracking-wider font-mono ${project.status === "CLASSIFIÉ" ? "border-red-500 text-red-400 bg-red-500/10" :
                                         project.status === "EN LIGNE" || project.status === "ACTIF" ? "border-green-500 text-green-400 bg-green-500/10" :
@@ -62,7 +62,7 @@ const RecentProjectsNew = () => {
                                         {project.status}
                                     </span>
                                 </div>
-                                <p className="text-xs text-gray-400 font-mono tracking-wider relative z-10 truncate">{project.title}</p>
+                                <p className={`${project.id === "ligne-deau" ? "text-[9px]" : "text-xs"} text-gray-400 font-mono tracking-wider relative z-10 truncate`}>{project.id === "ligne-deau" ? project.codename : project.title}</p>
 
                                 {/* Background Sweep Animation */}
                                 {activeProject === project.id && (
