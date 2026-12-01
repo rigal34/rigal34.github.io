@@ -220,7 +220,7 @@ export const projects = [
             "Plateforme de location de véhicules. Le client parcourt le catalogue, filtre par catégorie et réserve avec un prix calculé automatiquement. L'administrateur gère véhicules, catégories, réservations et utilisateurs depuis un tableau de bord.",
         tech: ["Symfony", "PHP 8", "MySQL", "Doctrine", "Twig", "Bootstrap"],
         stats: { Rôles: "2", Protection: "CSRF", Durée: "3 mois" },
-        liveUrl: "https://location-voiture.alwaysdata.net/",
+        liveUrl: "https://location-voiture.bruno34.com/",
         codeUrl: "https://github.com/rigal34/AutoRent",
     },
     {
