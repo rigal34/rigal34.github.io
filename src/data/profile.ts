@@ -34,7 +34,7 @@ export const hero = {
         "Développeur full stack",
         "Symfony · React · Java",
         "Des applications qui font gagner du temps",
-        "Disponible pour une alternance",
+        "Disponible immédiatement",
     ],
 };
 
@@ -57,11 +57,11 @@ export const about = {
     typing: [
         "Initialisation du profil...",
         "Développeur full stack",
-        "Concepteur Développeur d'Applications",
-        "En recherche d'alternance",
+        "Symfony · React · Java",
+        "Disponible immédiatement",
     ],
     intro:
-        "Développeur titulaire du titre professionnel Développeur Web et Web Mobile, je prépare à l'EPSI Montpellier le titre Concepteur Développeur d'Applications (niveau 6), en contrat de professionnalisation.",
+        "Développeur titulaire du titre professionnel Développeur Web et Web Mobile, j'ai suivi pendant 3 mois, de septembre à décembre 2026, la formation Concepteur Développeur d'Applications (niveau 6) à l'EPSI Montpellier.",
     highlights: [
         "AutoRent : une plateforme de location de véhicules en Symfony, conçue seul en trois mois, de la base de données à la mise en ligne.",
         "Sentinel : le tableau de bord React du sas de sécurité de mon équipe, au workshop national EPSI « Horizon 2080 ».",
@@ -158,11 +158,11 @@ export const experiences = [
     {
         id: "epsi",
         company: "EPSI Montpellier",
-        role: "Concepteur Développeur d'Applications",
-        period: "Sept. 2026 – sept. 2027",
+        role: "Formation Concepteur Développeur d'Applications",
+        period: "Sept. – déc. 2026",
         location: "Montpellier",
         description:
-            "Titre de niveau 6 (Bac+3) en contrat de professionnalisation. Je cherche l'entreprise qui m'accueillera : une semaine à l'école, deux semaines en entreprise.",
+            "Formation de niveau 6 (Bac+3), suivie pendant 3 mois.",
         details: [
             "Java 21 et Spring Boot dès le premier bloc de la formation.",
             "Bases de données : SQL, modélisation Merise et UML.",
@@ -170,7 +170,7 @@ export const experiences = [
             "Workshop national « Horizon 2080 » : projet Sentinel, en équipe de cinq.",
         ],
         tech: ["Java", "Spring Boot", "SQL", "UML", "Python"],
-        stats: { Niveau: "Bac+3", Rythme: "1 sem. / 2 sem.", Statut: "Alternance" },
+        stats: { Niveau: "Bac+3", Durée: "3 mois", Période: "Sept. – déc. 2026" },
     },
     {
         id: "dwwm",
@@ -383,11 +383,11 @@ export const aiTeammate = {
 export const educations = [
     {
         degree: "Concepteur Développeur d'Applications",
-        program: "Titre professionnel niveau 6 (Bac+3) · RNCP 37873",
+        program: "Formation niveau 6 (Bac+3) · RNCP 37873",
         location: "EPSI Montpellier",
-        date: "2026 – 2027",
-        grade: "En cours",
-        done: false,
+        date: "Sept. – déc. 2026",
+        grade: "3 mois",
+        done: true,
     },
     {
         degree: "Développeur Web et Web Mobile",
@@ -439,22 +439,6 @@ export const accreditations = [
         icon: "diplome",
     },
     {
-        title: "Concepteur Développeur d'Applications",
-        issuer: "Titre professionnel · EPSI Montpellier",
-        ref: "RNCP 37873",
-        level: "NIVEAU_6",
-        status: "EN COURS",
-        icon: "fusee",
-    },
-    {
-        title: "Contrat de professionnalisation",
-        issuer: "Profil ouvrant droit à des aides cumulables",
-        ref: "1 SEM. ÉCOLE / 2 SEM. ENTREPRISE",
-        level: "ALTERNANCE",
-        status: "DISPONIBLE",
-        icon: "alternance",
-    },
-    {
         title: "Permis B · véhiculé",
         issuer: "Mobilité autour de Montpellier",
         ref: "OCCITANIE",
@@ -470,5 +454,5 @@ export const contact = {
     titleTop: "Établir",
     titleBottom: "le contact",
     text:
-        "Un poste en alternance, un projet ou une simple question ? Le canal est ouvert : écrivez-moi, je réponds rapidement.",
+        "Un poste, un projet ou une simple question ? Le canal est ouvert : écrivez-moi, je réponds rapidement.",
 };
