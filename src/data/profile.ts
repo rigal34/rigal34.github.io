@@ -17,7 +17,7 @@ export const identity = {
     githubUser: "rigal34",
     githubUrl: "https://github.com/rigal34",
     linkedinUrl: "https://www.linkedin.com/in/bruno-rigal-dev/",
-    cvFile: "/cv-bruno-rigal.pdf",
+    cvFile: "/CV_Bruno_Rigal.pdf",
     cvDownloadName: "CV_Bruno_Rigal.pdf",
     photo: "/images/bruno-rigal.jpg",
     siteUrl: "https://rigal34.github.io",
@@ -64,7 +64,6 @@ export const about = {
         "Développeur titulaire du titre professionnel Développeur Web et Web Mobile, j'ai suivi pendant 3 mois, de septembre à décembre 2026, la formation Concepteur Développeur d'Applications (niveau 6) à l'EPSI Montpellier.",
     highlights: [
         "AutoRent : une plateforme de location de véhicules en Symfony, conçue seul en trois mois, de la base de données à la mise en ligne.",
-        "Sentinel : le tableau de bord React du sas de sécurité de mon équipe, au workshop national EPSI « Horizon 2080 ».",
         "Des automatisations n8n et Python qui récupèrent les informations et les rangent toutes seules dans Excel.",
         "Ligne d'Eau : un site professionnel de plomberie réalisé par Claude Opus 5.5, une IA, sous ma direction, puis mis en ligne.",
     ],
@@ -167,7 +166,6 @@ export const experiences = [
             "Java 21 et Spring Boot dès le premier bloc de la formation.",
             "Bases de données : SQL, modélisation Merise et UML.",
             "Python, environnement de développement, travail en équipe.",
-            "Workshop national « Horizon 2080 » : projet Sentinel, en équipe de cinq.",
         ],
         tech: ["Java", "Spring Boot", "SQL", "UML", "Python"],
         stats: { Niveau: "Bac+3", Durée: "3 mois", Période: "Sept. – déc. 2026" },
@@ -222,18 +220,6 @@ export const projects = [
         stats: { Rôles: "2", Protection: "CSRF", Durée: "3 mois" },
         liveUrl: "https://location-voiture.bruno34.com/",
         codeUrl: "https://github.com/rigal34/AutoRent",
-    },
-    {
-        id: "sentinel",
-        title: "Sentinel",
-        codename: "SAS_SENTINEL",
-        status: "TERMINÉ",
-        description:
-            "Workshop national EPSI « Horizon 2080 », en équipe de cinq : le sas de sécurité d'un vaisseau, piloté par une carte ESP8266 (badge NFC, porte motorisée, alarme). J'ai réalisé le tableau de bord React qui affiche les passages du sas à partir d'une API.",
-        tech: ["React", "API REST", "FastAPI", "Docker", "MQTT"],
-        stats: { Équipe: "5", Durée: "5 jours", "Ma partie": "React" },
-        liveUrl: "",
-        codeUrl: "https://github.com/SinjeHQ/WorkshopP4G6",
     },
     {
         id: "taskmanager",
