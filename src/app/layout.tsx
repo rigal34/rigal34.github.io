@@ -9,7 +9,7 @@ import { identity, slogan } from "@data/profile";
 
 const fullName = `${identity.firstName} ${identity.lastName}`;
 const title = `${fullName} | ${identity.title} à ${identity.city}`;
-const description = `${fullName}, ${identity.title.toLowerCase()} (Symfony, React, Java) à ${identity.city}, disponible pour une alternance. ${slogan}`;
+const description = `${fullName}, ${identity.title.toLowerCase()} (Symfony, React, Java) à ${identity.city}, disponible immédiatement. ${slogan}`;
 
 export const viewport: Viewport = {
   themeColor: "#000000",
