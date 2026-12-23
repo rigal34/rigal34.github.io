@@ -1,7 +1,7 @@
 # Portfolio — Bruno Rigal
 
 Site personnel de **Bruno Rigal**, développeur full stack à Montpellier (Symfony, React, Java).
-En ligne : **https://portfolio.bruno34.com** (sur mon serveur). L'ancienne adresse https://rigal34.github.io renvoie vers elle.
+En ligne : **https://rigal34.github.io**
 
 ## Crédit et licence
 
@@ -33,11 +33,9 @@ Puis ouvrir http://localhost:3000
 
 ## Mise en ligne
 
-À chaque `git push` sur la branche `main`, GitHub Actions construit le site et le range dans la branche
-`site-serveur` (fichier `.github/workflows/deploy.yml`). Mon serveur reprend cette branche chaque heure et la montre
-à https://portfolio.bruno34.com. Le site est aussi reconstruit chaque lundi matin, pour que les statistiques GitHub
-restent à jour. GitHub Pages ne publie plus que le dossier `redirection/` : un renvoi vers la nouvelle adresse,
-qui garde la page demandée (par exemple le CV).
+À chaque `git push` sur la branche `main`, GitHub Actions construit le site et le publie sur GitHub Pages
+(fichier `.github/workflows/deploy.yml`). Le site est aussi reconstruit chaque lundi matin,
+pour que les statistiques GitHub restent à jour.
 
 ## Technologies
 

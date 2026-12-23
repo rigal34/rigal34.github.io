@@ -20,7 +20,7 @@ export const identity = {
     cvFile: "/CV_Bruno_Rigal.pdf",
     cvDownloadName: "CV_Bruno_Rigal.pdf",
     photo: "/images/bruno-rigal.jpg",
-    siteUrl: "https://portfolio.bruno34.com",
+    siteUrl: "https://rigal34.github.io",
 };
 
 export const slogan =

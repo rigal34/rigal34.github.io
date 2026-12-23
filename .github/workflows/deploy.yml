@@ -1,7 +1,4 @@
-# Construit le site et le range dans la branche « site-serveur » : le serveur cosmos99 la récupère chaque heure
-# et la montre à https://portfolio.bruno34.com (rien n'est construit sur le serveur).
-# GitHub Pages (https://rigal34.github.io) ne montre plus qu'un renvoi vers cette adresse (dossier redirection/),
-# pour que les anciens liens (CV, profils) mènent toujours au portfolio.
+# Construit le site et le publie sur GitHub Pages (https://rigal34.github.io)
 # - à chaque envoi (push) sur la branche main
 # - chaque lundi matin, pour remettre à jour les statistiques GitHub
 # - ou à la main, depuis l'onglet Actions (bouton « Run workflow »)
@@ -15,8 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  # « write » : pour ranger le site construit dans la branche site-serveur
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -39,22 +35,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NEXT_TELEMETRY_DISABLED: 1
       - run: touch out/.nojekyll
-      # GitHub Pages : seulement le renvoi vers https://portfolio.bruno34.com (même page, même chemin)
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: redirection
-      # Le site construit, rangé seul dans la branche site-serveur (une seule version gardée, remplacée à chaque construction)
-      - name: Ranger le site construit pour le serveur (branche site-serveur)
-        working-directory: out
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git init -q -b site-serveur
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -q -m "Site construit le $(date -u '+%Y-%m-%d à %H:%M') (UTC), depuis ${GITHUB_SHA::7}"
-          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site-serveur
+          path: out
 
   deploy:
     needs: build
