@@ -1,6 +1,7 @@
-# Construit le site et le publie sur GitHub Pages (https://rigal34.github.io).
-# Le site construit est aussi rangé dans la branche « site-serveur » : le serveur cosmos99 la récupère chaque heure
+# Construit le site et le range dans la branche « site-serveur » : le serveur cosmos99 la récupère chaque heure
 # et la montre à https://portfolio.bruno34.com (rien n'est construit sur le serveur).
+# GitHub Pages (https://rigal34.github.io) ne montre plus qu'un renvoi vers cette adresse (dossier redirection/),
+# pour que les anciens liens (CV, profils) mènent toujours au portfolio.
 # - à chaque envoi (push) sur la branche main
 # - chaque lundi matin, pour remettre à jour les statistiques GitHub
 # - ou à la main, depuis l'onglet Actions (bouton « Run workflow »)
@@ -38,11 +39,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NEXT_TELEMETRY_DISABLED: 1
       - run: touch out/.nojekyll
+      # GitHub Pages : seulement le renvoi vers https://portfolio.bruno34.com (même page, même chemin)
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: out
-      # Après l'envoi à GitHub Pages : le même site construit, rangé seul dans la branche site-serveur
-      # (une seule version gardée, remplacée à chaque construction)
+          path: redirection
+      # Le site construit, rangé seul dans la branche site-serveur (une seule version gardée, remplacée à chaque construction)
       - name: Ranger le site construit pour le serveur (branche site-serveur)
         working-directory: out
         env:
